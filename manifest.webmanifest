@@ -1,0 +1,23 @@
+{
+  "name": "AGENDA 2027 — Mon année, mes progrès",
+  "short_name": "Agenda 2027",
+  "description": "Agenda personnel 2027 en français et darija.",
+  "start_url": "./",
+  "scope": "./",
+  "display": "standalone",
+  "background_color": "#f7f5ef",
+  "theme_color": "#142b3a",
+  "orientation": "portrait",
+  "icons": [
+    {
+      "src": "./icon-192.png",
+      "sizes": "192x192",
+      "type": "image/png"
+    },
+    {
+      "src": "./icon-512.png",
+      "sizes": "512x512",
+      "type": "image/png"
+    }
+  ]
+}
